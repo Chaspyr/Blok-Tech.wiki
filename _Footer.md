@@ -1,1 +1,1 @@
-Wiki for Blok Tech | YOUR_NAME | YOUR_CLASS |
+Wiki voor Blok Tech | Casper den Nijs | Tech-1 |
