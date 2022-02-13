@@ -1,5 +1,5 @@
-# Requirements List
-Momenteel heb ik de volgende requirements (gebaseerd op mijn Job Stories):
+# Requirement List
+Momenteel heb ik de volgende requirements (gebaseerd op de Job Stories):
 
 ### Must-Haves
 1. De gebruiker moet kunnen matchen op basis van games.
