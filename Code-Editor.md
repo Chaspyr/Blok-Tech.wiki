@@ -1,0 +1,1 @@
+Als code editor heb ik gekozen voor <a href="https://code.visualstudio.com/">Visual Studio Code</a>, omdat ik deze al voor een vrij lange tijd gebruik en je heel vrij ben in hoe je er in werkt. Voorheen gebruikte ik Atom, maar vind Visual Studio Code stuk uitgebreider en fijner werken.
