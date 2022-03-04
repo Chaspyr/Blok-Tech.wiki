@@ -1,1 +1,1 @@
-Express-Handlebars
+Ik ga gebruik maken van de templating engine Express-Handlebars, omdat deze geoptimaliseerd is om naast Express te gebruiken en deze tijdens de les aangeraden werd (tijdens Back-End). Na er even mee te hebben gewerkt vond ik het al snel makkelijk te gebruiken en begreep ik wat ik er mee kon doen. Daardoor heb gekozen om niet voor een andere te gaan en meteen bij deze te blijven hangen.
