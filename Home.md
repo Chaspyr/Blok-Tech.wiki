@@ -26,6 +26,5 @@ Hier zal ik alle documentatie gedurende de vakken Project Tech, Backend en Front
 * [✨ Progressive enchancement](https://github.com/casperdennijs/Blok-Tech/wiki/progressive-enhancement)
 
 ### Meta
-* [💬 Feedback](https://github.com/casperdennijs/Blok-Tech/wiki/feedback)
 * [🕖 Progressie](https://github.com/casperdennijs/Blok-Tech/wiki/progressie)
 * [🔗 Bronnen](https://github.com/casperdennijs/Blok-Tech/wiki/bronnen)
