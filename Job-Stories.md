@@ -1,5 +1,5 @@
-# Job stories
-Ik heb momenteel 5 Job stories uitgeschreven voor mijn matching applicatie concept:
+# Job Stories
+Ik heb momenteel 5 Job Stories uitgeschreven voor mijn matching applicatie concept:
 
 1. **Wanneer ik** met mensen wil gamen, **wil ik** kunnen matchen met mensen die dezelfde games spelen, **zodat ik** met hun bijvoorbeeld kan gaan gamen.
 2. **Wanneer ik** met iemand gematched ben, **wil ik** met hun kunnen communiceren, **zodat ik** ze beter kan leren kennen.
