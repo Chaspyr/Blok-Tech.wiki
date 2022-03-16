@@ -18,7 +18,7 @@
 * [📊 Database structuur](https://github.com/casperdennijs/Blok-Tech/wiki/database-structuur)
 
 ### Client-side
-* [✨ Progressive enchancement](https://github.com/casperdennijs/Blok-Tech/wiki/progressive-enhancement)
+* [✨ Progressive enhancement](https://github.com/casperdennijs/Blok-Tech/wiki/progressive-enhancement)
 
 ### Meta
 * [🕖 Progressie](https://github.com/casperdennijs/Blok-Tech/wiki/progressie)
