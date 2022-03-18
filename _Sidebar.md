@@ -19,6 +19,7 @@
 
 ### Client-side
 * [✨ Progressive enhancement](https://github.com/casperdennijs/Blok-Tech/wiki/progressive-enhancement)
+* [🗂️ API](https://github.com/casperdennijs/Blok-Tech/wiki/api)
 
 ### Meta
 * [🕖 Progressie](https://github.com/casperdennijs/Blok-Tech/wiki/progressie)
