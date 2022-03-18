@@ -24,6 +24,7 @@ Hier zal ik alle documentatie gedurende de vakken Project Tech, Backend en Front
 
 ### Client-side
 * [✨ Progressive enhancement](https://github.com/casperdennijs/Blok-Tech/wiki/progressive-enhancement)
+* [🗂️ API](https://github.com/casperdennijs/Blok-Tech/wiki/api)
 
 ### Meta
 * [🕖 Progressie](https://github.com/casperdennijs/Blok-Tech/wiki/progressie)
