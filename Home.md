@@ -19,7 +19,7 @@ Hier zal ik alle documentatie gedurende de vakken Project Tech, Backend en Front
 * [🚀 Deployment](https://github.com/casperdennijs/Blok-Tech/wiki/deployment)*
 
 ### Server-side
-* [🚒 Template Engine](https://github.com/casperdennijs/Blok-Tech/wiki/template-engine)
+* [🚒 Template Engine](https://github.com/casperdennijs/Blok-Tech/wiki/template-engine)*
 * [📊 Database structuur](https://github.com/casperdennijs/Blok-Tech/wiki/database-structuur)
 
 ### Client-side
