@@ -15,8 +15,8 @@ Hier zal ik alle documentatie gedurende de vakken Project Tech, Backend en Front
 * [💻 Code editor](https://github.com/casperdennijs/Blok-Tech/wiki/code-editor)
 * [🖥️ Terminal (CLI)](https://github.com/casperdennijs/Blok-Tech/wiki/terminal)
 * [⌨️ Code standaarden](https://github.com/casperdennijs/Blok-Tech/wiki/code-standaarden)
-* [📏 Linter & formatter](https://github.com/casperdennijs/Blok-Tech/wiki/linter-formatter)
-* [🚀 Deployment](https://github.com/casperdennijs/Blok-Tech/wiki/deployment)
+* [📏 Linter & formatter](https://github.com/casperdennijs/Blok-Tech/wiki/linter-formatter)*
+* [🚀 Deployment](https://github.com/casperdennijs/Blok-Tech/wiki/deployment)*
 
 ### Server-side
 * [🚒 Template Engine](https://github.com/casperdennijs/Blok-Tech/wiki/template-engine)
@@ -29,3 +29,5 @@ Hier zal ik alle documentatie gedurende de vakken Project Tech, Backend en Front
 ### Meta
 * [🕖 Progressie](https://github.com/casperdennijs/Blok-Tech/wiki/progressie)
 * [🔗 Bronnen](https://github.com/casperdennijs/Blok-Tech/wiki/bronnen)
+
+" * " = aanpassingen doorgevoerd voor A2 oplevering
